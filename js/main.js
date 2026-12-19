@@ -3,6 +3,7 @@
  *  1. the phone menu toggle
  *  2. Previous / Next buttons for the testimonials carousel (phones and tablets)
  *  3. the current year in the footer
+ *  4. fade-up of sections as they scroll into view
  */
 (function () {
   'use strict';
@@ -36,6 +37,22 @@
         step(button.getAttribute('data-carousel') === 'next' ? 1 : -1);
       });
     });
+  }
+
+  // 4. Scroll reveal. Skipped when the visitor prefers less motion.
+  var revealItems = document.querySelectorAll('[data-reveal]');
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (revealItems.length && 'IntersectionObserver' in window && !reduceMotion) {
+    document.documentElement.classList.add('js');
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -10% 0px' });
+    revealItems.forEach(function (item) { revealObserver.observe(item); });
   }
 
   // 3. Footer year

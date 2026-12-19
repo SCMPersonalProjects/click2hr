@@ -31,7 +31,7 @@
   --font-body: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
 
   /* Layout */
-  --container: 1140px;
+  --container: 1186px;
   --gutter: 24px;
   --section-space: clamp(72px, 10vw, 128px);
   --radius-lg: 28px;

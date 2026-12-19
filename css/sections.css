@@ -37,7 +37,7 @@
     linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
   background-size: 52px 52px;
 }
-.hero__content { position: relative; z-index: 1; padding-top: 92px; padding-bottom: 64px; }
+.hero__content { position: relative; z-index: 1; padding-top: 92px; padding-bottom: 96px; }
 .hero__tag {
   display: inline-block;
   padding: 9px 16px;
@@ -46,17 +46,19 @@
   border: 1px solid rgba(255, 255, 255, 0.22);
   font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
 }
-.hero h1 { font-size: clamp(44px, 6.2vw, 88px); line-height: 1.12; margin: 36px 0 28px; }
+.hero h1 { font-size: clamp(44px, 6.4vw, 92px); line-height: 1.12; margin: 36px 0 28px; }
+.hero h1 .lines { display: block; max-width: 9em; }
 .hero h1 .accent { display: block; color: var(--teal); }
 .hero__lead { font-size: clamp(18px, 2vw, 27px); font-weight: 300; line-height: 1.5; max-width: 680px; color: rgba(255, 255, 255, 0.86); margin-bottom: 44px; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero__stats {
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;
+  max-width: 770px;
   margin-top: 56px; padding-top: 28px;
   border-top: 1px solid rgba(255, 255, 255, 0.22);
 }
-.hero__stats dt { font-family: var(--font-display); font-weight: 700; font-size: 22px; }
-.hero__stats dd { margin: 0; font-size: 15px; color: rgba(255, 255, 255, 0.75); }
+.hero__stats dt { font-weight: 600; font-size: 18px; }
+.hero__stats dd { margin: 0; font-size: 16px; color: rgba(255, 255, 255, 0.75); }
 
 /* ---------- Services ---------- */
 .services__head {
@@ -90,11 +92,12 @@
 .how__item { padding: 32px 28px 40px; }
 .how__item + .how__item { border-left: 1px solid rgba(255, 255, 255, 0.3); }
 .how__icon { width: 28px; height: 28px; color: var(--teal); margin-bottom: 48px; }
-.how__item h3 { font-size: 23px; font-weight: 700; margin-bottom: 14px; }
-.how__item p { font-size: 17px; }
+.how__item h3 { font-size: 24px; font-weight: 700; margin-bottom: 14px; }
+.how__item p { font-size: 18px; }
 
 /* ---------- Testimonials ---------- */
-.testimonials { padding-top: 0; }
+.testimonials { padding-top: clamp(40px, 8vw, 112px); }
+.testimonials .container { max-width: calc(var(--container) - 28px + 2 * var(--gutter)); }
 .testimonials__head { text-align: center; margin-bottom: 48px; }
 .testimonials__head p:last-child { margin-top: 16px; font-size: 15px; color: var(--sage-light); }
 .testimonials__track {
@@ -109,10 +112,10 @@
   border-radius: var(--radius-md);
   padding: 36px;
 }
-.quote-card__mark { font-family: Georgia, serif; font-size: 56px; line-height: 1; color: var(--teal); height: 40px; margin-bottom: 32px; }
+.quote-card__mark { font-family: Georgia, serif; font-size: 56px; line-height: 1; color: var(--teal); height: 40px; margin-bottom: 56px; }
 .quote-card blockquote { font-size: 16px; flex: 1; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
 .quote-card figcaption { font-weight: 700; padding-top: 20px; }
-.quote-card figcaption span { display: block; font-weight: 400; color: var(--ink-soft); font-size: 14px; }
+.quote-card figcaption span { display: block; }
 .testimonials__controls { display: none; align-items: center; justify-content: center; gap: 16px; margin-top: 28px; }
 .testimonials__controls button {
   width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
@@ -195,6 +198,7 @@
 
 @media (max-width: 600px) {
   .hero__actions .btn { width: 100%; }
+  .services__head h2 br { display: none; }
   .hero__stats { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .how__panel { grid-template-columns: minmax(0, 1fr); }
   .how__item + .how__item { border-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.3); }
