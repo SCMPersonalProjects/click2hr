@@ -1,0 +1,45 @@
+/*
+ * Design tokens — the single source of truth for colour, type and spacing.
+ * Change a value here and it updates everywhere on the site.
+ */
+:root {
+  /* Brand colours */
+  --green-900: #003B2E;   /* footer, darkest green */
+  --green-800: #00382B;   /* start of dark gradients */
+  --green-600: #006B5B;   /* middle of dark gradients */
+  --green-500: #007A5E;   /* end of dark gradients */
+  --teal: #17A589;        /* accent: highlighted headline, icons, quote marks */
+  --sage: #8FC2AE;        /* contact buttons */
+  --sage-light: #A9CDBB;  /* eyebrow labels on dark backgrounds */
+  --moss: #5E7A63;        /* eyebrow labels on light backgrounds */
+  --linkedin: #0A73B7;
+
+  /* Neutrals */
+  --ink: #1B1F1D;         /* headings and body text on light */
+  --ink-soft: #5B6360;    /* secondary text on light */
+  --mint: #F5FFFA;        /* light section background */
+  --paper: #FBFAF7;       /* cards */
+  --line: #E4E8E5;        /* borders and rules on light */
+  --white: #FFFFFF;
+
+  /* Gradients */
+  --gradient-dark: linear-gradient(90deg, var(--green-800) 0%, #00473A 30%, var(--green-600) 50%, var(--green-500) 100%);
+  --gradient-hero: linear-gradient(90deg, rgba(0, 56, 43, 0.96) 0%, rgba(0, 71, 58, 0.82) 40%, rgba(0, 71, 58, 0.35) 100%);
+
+  /* Type */
+  --font-display: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Layout */
+  --container: 1140px;
+  --gutter: 24px;
+  --section-space: clamp(72px, 10vw, 128px);
+  --radius-lg: 28px;
+  --radius-md: 20px;
+  --radius-pill: 999px;
+  --header-height: 76px;
+
+  /* Effects */
+  --shadow-soft: 0 24px 60px rgba(0, 59, 46, 0.12);
+  --shadow-button: 0 6px 16px rgba(0, 0, 0, 0.18);
+}

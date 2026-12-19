@@ -1,0 +1,73 @@
+/*
+ * Base styles: reset, typography and reusable building blocks
+ * (container, section, eyebrow, buttons). Section-specific styles live in sections.css.
+ */
+
+/* Reset */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--header-height); }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--mint);
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3, p, ul, blockquote, figure { margin: 0; }
+button { font: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Typography */
+h1, h2 { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.03em; }
+h2 { font-size: clamp(24px, 2.4vw, 28px); line-height: 1.2; }
+h3 { font-family: var(--font-body); font-weight: 600; line-height: 1.3; }
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--moss);
+  margin-bottom: 16px;
+}
+.on-dark .eyebrow { color: var(--sage-light); }
+
+/* Layout */
+.container { width: 100%; max-width: calc(var(--container) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
+.section { padding: var(--section-space) 0; }
+.on-dark { color: var(--white); background: var(--gradient-dark); }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 28px;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn svg { width: 18px; height: 18px; flex: none; }
+.btn--light { background: var(--white); color: var(--ink); }
+.btn--outline { border-color: rgba(255, 255, 255, 0.55); color: var(--white); }
+
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
