@@ -7,7 +7,7 @@ styles: ["/css/blog.css"]
   Blog post layout. Each post is a Markdown file in src/blog/posts/ with front matter:
     title, description, date, category, image, imageAlt  (required)
     intro         short lead paragraph under the image
-    topCta        { heading, text, button } call-out box under the intro
+    callout       { heading, text, button } -> place with {% include "partials/post-callout.njk" %}
     highlights    list of short points  -> place with {% include "partials/post-highlights.njk" %}
     pullQuote     one sentence          -> place with {% include "partials/post-quote.njk" %}
     faqs          list of { q, a }      -> place with {% include "partials/post-faqs.njk" %}
@@ -26,14 +26,6 @@ styles: ["/css/blog.css"]
 
     {%- if intro %}
     <p class="post__intro">{{ intro }}</p>
-    {%- endif %}
-
-    {%- if topCta %}
-    <aside class="post__callout">
-      <h2>{{ topCta.heading }}</h2>
-      <p>{{ topCta.text }}</p>
-      <a class="btn btn--dark" href="/#contact">{{ topCta.button or "Book a call" }}</a>
-    </aside>
     {%- endif %}
 
     <div class="post__body">

@@ -4,9 +4,9 @@ description: "Click2HR provides senior employee relations advisory across Southe
 date: 2026-10-24
 category: "Employee relations"
 image: /assets/img/blog/employee-relations.jpg
-imageAlt: "An HR advisor reviewing documents with a manager at a meeting table"
+imageAlt: "Employee relations handled with seniority and local context"
 intro: "When a people situation escalates beyond your playbook, you need someone who has navigated this before, in this region."
-topCta:
+callout:
   heading: "Get senior HR guidance on your employee relations situation"
   text: "Book a confidential call and talk through your situation with an experienced HR advisor who knows Southeast Asia."
   button: "Book a confidential call"
@@ -33,6 +33,8 @@ cta:
   text: "If you are in the middle of a difficult employee situation and you are not sure you have the right process in place, the best next step is a direct conversation. Bring the facts as you know them and we will tell you honestly what we see."
   button: "Book a confidential call"
 ---
+
+{% include "partials/post-callout.njk" %}
 
 ## Employee relations in SEA is not a standard playbook problem
 
