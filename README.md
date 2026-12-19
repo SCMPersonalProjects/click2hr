@@ -21,6 +21,8 @@ eleventy.config.js        build config (filters, passthrough copies)
 Dockerfile, nginx.conf    production image: Node build stage + nginx
 ```
 
+Design values (colours, sizes, fonts) come from the original Canva design data of the live site. Fonts are self-hosted in `src/assets/fonts/` (no Google Fonts dependency).
+
 Conventions: BEM-style class names, colours only via tokens, content in templates/Markdown (not JS), contact details only in `site.js`, every image has `alt` text and explicit `width`/`height`.
 
 ## Develop locally
