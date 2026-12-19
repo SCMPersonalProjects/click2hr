@@ -24,18 +24,36 @@ styles: ["/css/blog.css"]
 
     <img class="post__image" src="{{ image }}" alt="{{ imageAlt }}" width="1200" height="800">
 
-    {%- if intro %}
-    <p class="post__intro">{{ intro }}</p>
-    {%- endif %}
+    {%- set sections = content | headings %}
+    <div class="post__layout">
+      {%- if sections.length > 1 %}
+      <nav class="post__toc" aria-label="On this page">
+        <details open>
+          <summary>On this page</summary>
+          <ol>
+            {%- for s in sections %}
+            <li><a href="#{{ s.id }}">{{ s.text }}</a></li>
+            {%- endfor %}
+          </ol>
+        </details>
+      </nav>
+      {%- endif %}
 
-    <div class="post__body">
-      {{ content | safe }}
-    </div>
+      <div class="post__main">
+        {%- if intro %}
+        <p class="post__intro">{{ intro }}</p>
+        {%- endif %}
+
+        <div class="post__body">
+          {{ content | withHeadingIds | safe }}
+        </div>
 
     <aside class="post__cta on-dark">
       <h2>{{ cta.heading or "Talk to us about your HR in Southeast Asia" }}</h2>
       <p>{{ cta.text or "Tell us where you are and what you're navigating, and we'll share how we can help." }}</p>
       <a class="btn btn--light" href="/#contact">{{ cta.button or "Book a call" }}</a>
     </aside>
+      </div>
+    </div>
   </article>
 </main>

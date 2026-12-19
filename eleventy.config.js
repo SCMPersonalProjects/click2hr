@@ -19,6 +19,16 @@ export default function (eleventyConfig) {
   const md = markdownIt({ html: true });
   eleventyConfig.addFilter("markdown", (text = "") => md.render(String(text)));
 
+  // "On this page" menu: plain <h2> headings in an article body get an id, and are listed.
+  // Headings with a class (e.g. call-out boxes) are left out on purpose.
+  const slug = (text) => text.replace(/<[^>]+>/g, "").toLowerCase().replace(/&[a-z]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  eleventyConfig.addFilter("withHeadingIds", (html = "") =>
+    html.replace(/<h2>(.*?)<\/h2>/g, (_, text) => `<h2 id="${slug(text)}">${text}</h2>`)
+  );
+  eleventyConfig.addFilter("headings", (html = "") =>
+    [...html.matchAll(/<h2>(.*?)<\/h2>/g)].map(([, text]) => ({ id: slug(text), text: text.replace(/<[^>]+>/g, "") }))
+  );
+
   return {
     dir: { input: "src", output: "_site", includes: "_includes", data: "_data" },
     markdownTemplateEngine: "njk",

@@ -31,7 +31,7 @@ The site is built with Eleventy: source files in `src/`, built pages in `_site/`
 
 ## Adding an article
 
-Copy an existing file in `src/blog/posts/`, rename it to the new address (lowercase, hyphens), and change the front matter (title, description, date, category, image, imageAlt, intro) and the body. Optional parts — `topCta`, `highlights`, `pullQuote`, `faqs`, `cta` — are described at the top of `src/_includes/layouts/post.njk`. Add the image to `src/assets/img/blog/` (about 1200 px wide, JPG). New articles appear on `/blog/` automatically, newest first.
+Copy an existing file in `src/blog/posts/`, rename it to the new address (lowercase, hyphens), and change the front matter (title, description, date, category, image, imageAlt, intro) and the body. Optional parts — `topCta`, `highlights`, `pullQuote`, `faqs`, `cta` — are described at the top of `src/_includes/layouts/post.njk`. Add the image to `src/assets/img/blog/` (about 1200 px wide, JPG). New articles appear on `/blog/` automatically, newest first. The "On this page" menu is built automatically from the article's `##` headings, so give each section a clear `##` heading.
 
 ## Style rules
 

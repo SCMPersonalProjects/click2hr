@@ -22,11 +22,21 @@
 
 /* ---------- Single article ---------- */
 .post { padding: 56px 0 var(--section-space); }
-.post__container { max-width: calc(760px + 2 * var(--gutter)); }
+.post__container { max-width: calc(1066px + 2 * var(--gutter)); }
 .post__back { display: inline-block; color: var(--green-600); text-decoration: none; font-size: 15px; margin-bottom: 32px; }
-.post__title { font-size: clamp(30px, 4vw, 42px); line-height: 1.15; margin-bottom: 16px; }
+.post__title { font-size: clamp(30px, 4vw, 44px); line-height: 1.15; margin-bottom: 16px; max-width: 900px; }
 .post__date { display: inline-block; font-size: 14px; color: var(--green-600); background: rgba(23, 165, 137, 0.12); padding: 4px 10px; border-radius: 6px; }
 .post__image { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-md); margin: 32px 0; }
+.post__layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 56px; align-items: start; }
+.post__main { max-width: 760px; }
+.post__toc { position: sticky; top: calc(var(--header-height) + 24px); font-size: 14px; }
+.post__toc summary { font-weight: 600; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--moss); margin-bottom: 12px; list-style: none; cursor: default; }
+.post__toc summary::-webkit-details-marker { display: none; }
+.post__toc ol { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--line); }
+.post__toc li a { display: block; padding: 6px 0 6px 14px; margin-left: -2px; border-left: 2px solid transparent; text-decoration: none; color: var(--ink-soft); line-height: 1.4; }
+.post__toc li a:hover { color: var(--green-600); border-left-color: var(--teal); }
+.post__body h2[id] { scroll-margin-top: calc(var(--header-height) + 16px); }
+
 .post__intro { font-size: 21px; font-weight: 300; line-height: 1.55; color: var(--ink-soft); margin-bottom: 40px; }
 
 .post__body { font-size: 17px; color: var(--ink); }
@@ -79,6 +89,10 @@
 
 @media (max-width: 960px) {
   .blog__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .post__layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .post__toc { position: static; margin-bottom: 32px; padding: 16px 20px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-md); }
+  .post__toc summary { cursor: pointer; margin-bottom: 0; }
+  .post__toc details[open] summary { margin-bottom: 12px; }
 }
 @media (max-width: 600px) {
   .blog__grid { grid-template-columns: minmax(0, 1fr); }
