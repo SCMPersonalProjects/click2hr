@@ -34,8 +34,8 @@ Secrets (repo > Settings > Secrets > Actions): `TS_OAUTH_CLIENT_ID`, `TS_OAUTH_S
 
 The domain is registered at GoDaddy and its DNS stays there. Only the `@` and `www` records point at the VPS. The Google Workspace email records (MX, SPF/DKIM TXT, Google verification) are left untouched.
 
+`blog.click2hr.com` is a separate blog hosted elsewhere, not in this repo. Leave its DNS record as it is. The blog's "Visit website" link goes to `www.click2hr.com`, so `www` must keep working.
+
 ## Open items
 
-- Hero photo (`assets/img/hero-singapore-skyline.jpg`): export from Canva, then uncomment the `<img>` in the hero.
-- Danielle's LinkedIn URL ("Connect with me") and the Click2HR company LinkedIn URL: marked `TODO` in `index.html`.
 - Confirm the contact email (`contact@click2hr.com`).

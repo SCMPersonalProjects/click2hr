@@ -36,4 +36,4 @@ Never push to `main` without step 4. Never force-push or rewrite history.
 
 ## Off-limits without Sachin
 
-DNS (GoDaddy — never touch the Google email records), Coolify, the deploy workflow, GitHub secrets and repo settings.
+DNS (GoDaddy — never touch the Google email records or the `blog` record), Coolify, the deploy workflow, GitHub secrets and repo settings.
