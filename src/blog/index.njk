@@ -1,0 +1,31 @@
+---
+layout: layouts/base.njk
+title: "HR insights for Southeast Asia | Click2HR"
+description: "Practical HR guidance for international companies operating in Singapore and Southeast Asia: employee relations, handbooks, contracts and performance management."
+permalink: /blog/
+styles: ["/css/blog.css"]
+---
+<main class="blog">
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Insights</p>
+      <h1 class="blog__title">HR insights for Southeast Asia</h1>
+      <p class="blog__intro">Practical guidance for international companies building and running teams across the region.</p>
+
+      <div class="blog__grid">
+        {%- for post in collections.posts | reverse %}
+        <a class="post-card" href="{{ post.url }}">
+          <img src="{{ post.data.image }}" alt="" width="600" height="400" loading="lazy">
+          <div class="post-card__body">
+            <time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time>
+            <h2>{{ post.data.title }}</h2>
+            <p>{{ post.data.description }}</p>
+          </div>
+        </a>
+        {%- else %}
+        <p>New articles are on their way.</p>
+        {%- endfor %}
+      </div>
+    </div>
+  </section>
+</main>

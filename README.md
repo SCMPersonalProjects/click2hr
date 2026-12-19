@@ -4,29 +4,36 @@ Static website for Click2HR: HR operations, advisory and local compliance for in
 
 ## Structure
 
-```
-index.html          all content (one page, sections in order)
-css/tokens.css      design tokens: colours, fonts, spacing, radii
-css/base.css        reset, typography, container, buttons
-css/sections.css    one block per section, in page order, then responsive rules
-js/main.js          progressive enhancement only (menu, carousel arrows, year)
-assets/img/         photos
-```
-
-No build step and no dependencies: what's in the repo is what's served.
-
-Conventions: BEM-style class names (`block__element--modifier`), colours only via tokens, content stays in HTML (not in JS), every image has `alt` text and explicit `width`/`height`.
-
-## Preview locally
+Built with [Eleventy](https://www.11ty.dev/) (static site generator). Source in `src/`, output in `_site/`.
 
 ```
-python3 -m http.server 8000
+src/
+  index.njk               home page content
+  blog/index.njk          article list (/blog/)
+  blog/posts/*.md         one Markdown file per article (/blog/<file-name>/)
+  _data/site.js           contact details and company facts used site-wide
+  _includes/layouts/      base.njk (every page), post.njk (articles)
+  _includes/partials/     header, footer, article building blocks
+  css/                    tokens.css, base.css, sections.css (home), blog.css
+  js/main.js              progressive enhancement only
+  assets/img/             photos (blog images in assets/img/blog/)
+eleventy.config.js        build config (filters, passthrough copies)
+Dockerfile, nginx.conf    production image: Node build stage + nginx
 ```
-then open http://localhost:8000.
+
+Conventions: BEM-style class names, colours only via tokens, content in templates/Markdown (not JS), contact details only in `site.js`, every image has `alt` text and explicit `width`/`height`.
+
+## Develop locally
+
+```
+npm install
+npm start          # dev server with live reload on http://localhost:8080
+npm run build      # build into _site/
+```
 
 ## Deploy
 
-Pushing to `main` deploys automatically: a GitHub Action joins the tailnet (`tag:ci`) and calls the Coolify deploy webhook. Hosted on the Hostinger VPS via Coolify, same as gmchr.com.
+Coolify builds the `Dockerfile` (Node builds the site, nginx serves it). Pushing to `main` deploys automatically: a GitHub Action joins the tailnet (`tag:ci`) and calls the Coolify deploy webhook. Hosted on the Hostinger VPS via Coolify, same as gmchr.com.
 
 Secrets (repo > Settings > Secrets > Actions): `TS_OAUTH_CLIENT_ID`, `TS_OAUTH_SECRET`, `COOLIFY_TOKEN`, `COOLIFY_WEBHOOK`.
 
@@ -34,8 +41,10 @@ Secrets (repo > Settings > Secrets > Actions): `TS_OAUTH_CLIENT_ID`, `TS_OAUTH_S
 
 The domain is registered at GoDaddy and its DNS stays there. Only the `@` and `www` records point at the VPS. The Google Workspace email records (MX, SPF/DKIM TXT, Google verification) are left untouched.
 
-`blog.click2hr.com` is a separate blog hosted elsewhere, not in this repo. Leave its DNS record as it is. The blog's "Visit website" link goes to `www.click2hr.com`, so `www` must keep working.
+The blog has moved into this site at `/blog/` (it was on `blog.click2hr.com`, hosted by Miracly). At the DNS switch, point the `blog` record at the VPS too and add `blog.click2hr.com` as a domain in Coolify: `nginx.conf` permanently redirects every old article address to `/blog/<same-path>`. Cancel Miracly only after that redirect is live.
 
 ## Open items
+
+- Import the remaining blog posts from blog.click2hr.com (1 of 7 done).
 
 - Confirm the contact email (`contact@click2hr.com`).

@@ -1,0 +1,49 @@
+---
+layout: layouts/base.njk
+ogType: article
+styles: ["/css/blog.css"]
+---
+{#
+  Blog post layout. Each post is a Markdown file in src/blog/posts/ with front matter:
+    title, description, date, category, image, imageAlt  (required)
+    intro         short lead paragraph under the image
+    topCta        { heading, text, button } call-out box under the intro
+    highlights    list of short points  -> place with {% include "partials/post-highlights.njk" %}
+    pullQuote     one sentence          -> place with {% include "partials/post-quote.njk" %}
+    faqs          list of { q, a }      -> place with {% include "partials/post-faqs.njk" %}
+    faqTitle      heading above the FAQs
+    cta           { heading, text, button } closing call to action (defaults below)
+  The includes go inside the Markdown body so each post keeps its own section order.
+#}
+<main class="post">
+  <article class="container post__container">
+    <a class="post__back" href="/blog/">&larr; All articles</a>
+    <p class="eyebrow">{{ category }}</p>
+    <h1 class="post__title">{{ title }}</h1>
+    <time class="post__date" datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>
+
+    <img class="post__image" src="{{ image }}" alt="{{ imageAlt }}" width="1200" height="800">
+
+    {%- if intro %}
+    <p class="post__intro">{{ intro }}</p>
+    {%- endif %}
+
+    {%- if topCta %}
+    <aside class="post__callout">
+      <h2>{{ topCta.heading }}</h2>
+      <p>{{ topCta.text }}</p>
+      <a class="btn btn--dark" href="/#contact">{{ topCta.button or "Book a call" }}</a>
+    </aside>
+    {%- endif %}
+
+    <div class="post__body">
+      {{ content | safe }}
+    </div>
+
+    <aside class="post__cta on-dark">
+      <h2>{{ cta.heading or "Talk to us about your HR in Southeast Asia" }}</h2>
+      <p>{{ cta.text or "Tell us where you are and what you're navigating, and we'll share how we can help." }}</p>
+      <a class="btn btn--light" href="/#contact">{{ cta.button or "Book a call" }}</a>
+    </aside>
+  </article>
+</main>

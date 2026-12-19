@@ -1,0 +1,9 @@
+<section class="post__faqs">
+  <h2>{{ faqTitle or "Common questions" }}</h2>
+{%- for faq in faqs %}
+  <details>
+    <summary>{{ faq.q }}</summary>
+    <div>{{ faq.a | markdown | safe }}</div>
+  </details>
+{%- endfor %}
+</section>
