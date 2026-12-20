@@ -2,7 +2,7 @@
 export default {
   name: "Click2HR",
   url: "https://click2hr.com",
-  legalName: "Leenders Solutions Pte. Ltd",
+  legalName: "Leenders Solutions Pte. Ltd.",
   uen: "202514400H",
   address: "60 Paya Lebar Road, #06-28 Paya Lebar Square, Singapore 409051",
   email: "contact@click2hr.com",
