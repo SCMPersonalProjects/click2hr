@@ -6,12 +6,13 @@ This repo is the live website click2hr.com (Click2HR). The main editor is Daniel
 
 Every push to `main` goes live within about a minute (GitHub Action → Coolify). So for every change:
 
-1. **Understand.** Restate the change in one or two sentences. If it is unclear, ask one question.
-2. **Edit locally only.** Make the change in your working copy. Do not commit or push yet.
-3. **Preview.** Run `npm run preview` (a build with relative links, written to `_preview/`), then show Danielle what it will look like: publish the whole `_preview/` folder (all `.html`, `css/`, `js/` and `assets/` files) as a private preview artifact. Never publish `_site/` as a preview: its links start at the top of the domain and break in the preview viewer. Also give a short list of exactly what changed (old text → new text).
-4. **Wait for explicit approval.** Only proceed when she clearly says yes ("approve", "go ahead", "publish"). Anything else — silence, "looks nice", a question, a new request — is not approval. If she asks for tweaks, update the preview and ask again.
-5. **Publish.** Commit with a plain-English message describing the change, push to `main`, and tell her it will be live in about a minute.
-6. **Undo on request.** If she wants a change reversed, revert that commit (preview first, same approval rule).
+1. **Understand.** Clarify the requested change, exact wording, placement and images. Do not guess.
+2. **Preview.** Before editing, show the exact old text → new text or image replacements and ask "Shall I publish this?"
+3. **Wait for explicit approval.** Only proceed after clear approval. For tweaks, show the revised preview and ask again.
+4. **Implement and validate.** Prepare changes locally where possible. Review affected files, consistency and risks. Choose validation appropriate to the change; npm ci and npm run build are not mandatory. Straightforward editorial changes may be made directly through GitHub after review.
+5. **Publish.** Once validated, commit and push to main with a plain-English summary and list of old → new changes.
+6. **Verify.** Check publication where possible and report any issues or validation limitations.
+7. **Undo.** Preview the reversal, obtain explicit approval, then revert the relevant commit and push.
 
 Never push to `main` without step 4. Never force-push or rewrite history.
 
