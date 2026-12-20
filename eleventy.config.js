@@ -3,6 +3,9 @@
 import markdownIt from "markdown-it";
 
 export default function (eleventyConfig) {
+  // True for preview builds (npm run preview); used to keep previews out of search engines
+  eleventyConfig.addGlobalData("isPreview", !!process.env.PREVIEW);
+
   // Copy static files through unchanged
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/js");

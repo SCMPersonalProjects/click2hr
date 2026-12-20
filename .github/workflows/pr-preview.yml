@@ -1,0 +1,62 @@
+# Builds a preview of every pull request and posts its link on the pull request.
+# Previews are served by GitHub Pages from the gh-pages branch, one folder per pull request,
+# and removed when the pull request is merged or closed. The live site is not affected.
+name: PR preview
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, closed]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: preview-${{ github.event.number }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    if: github.event.action != 'closed'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Build preview (relative links, not indexed)
+        run: |
+          npm ci
+          npm run preview
+
+      - name: Publish to GitHub Pages folder pr-${{ github.event.number }}
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: _preview
+          branch: gh-pages
+          target-folder: pr-${{ github.event.number }}
+          clean: true
+
+      - name: Post the preview link on the pull request
+        uses: marocchino/sticky-pull-request-comment@v2
+        with:
+          message: |
+            **Preview of this change:** https://scmpersonalprojects.github.io/click2hr/pr-${{ github.event.number }}/
+
+            It is ready about a minute after this comment. If it looks right, press **Merge pull request** to publish it to the live site.
+
+  cleanup:
+    if: github.event.action == 'closed'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Remove this pull request's preview
+        run: |
+          git clone --depth 1 --branch gh-pages "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" pages || exit 0
+          cd pages
+          git rm -rq --ignore-unmatch "pr-${{ github.event.number }}"
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -qm "Remove preview for pull request ${{ github.event.number }}" || exit 0
+          git push
