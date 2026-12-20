@@ -50,3 +50,4 @@ The blog has moved into this site at `/blog/` (it was on `blog.click2hr.com`, ho
 
 
 - Confirm the contact email (`contact@click2hr.com`).
+
