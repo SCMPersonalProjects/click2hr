@@ -30,7 +30,8 @@ Conventions: BEM-style class names, colours only via tokens, content in template
 ```
 npm install
 npm start          # dev server with live reload on http://localhost:8080
-npm run build      # build into _site/
+npm run build      # build into _site/ (what the live site serves)
+npm run preview    # build into _preview/ with relative links, for private preview links
 ```
 
 ## Deploy

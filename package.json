@@ -4,7 +4,8 @@
   "description": "click2hr.com website (Eleventy static site)",
   "scripts": {
     "build": "eleventy",
-    "start": "eleventy --serve"
+    "start": "eleventy --serve",
+    "preview": "PREVIEW=1 eleventy --output=_preview"
   },
   "repository": {
     "type": "git",

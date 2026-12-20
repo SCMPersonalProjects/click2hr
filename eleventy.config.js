@@ -29,6 +29,23 @@ export default function (eleventyConfig) {
     [...html.matchAll(/<h2>(.*?)<\/h2>/g)].map(([, text]) => ({ id: slug(text), text: text.replace(/<[^>]+>/g, "") }))
   );
 
+  // Preview builds (npm run preview) rewrite site-root links such as "/css/base.css" or "/blog/"
+  // into relative links, so the built pages also work when opened from a sub-folder
+  // (e.g. a private preview link) instead of the top of a domain.
+  if (process.env.PREVIEW) {
+    eleventyConfig.addTransform("relative-links", function (html) {
+      if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return html;
+      const rel = this.page.outputPath.replace(/^\.?\/?_preview\//, "");
+      const depth = rel.split("/").length - 1;
+      const up = "../".repeat(depth);
+      return html.replace(/(href|src)="\/(?!\/)([^"]*)"/g, (_, attr, path) => {
+        let [file, hash = ""] = path.split("#");
+        if (file === "" || file.endsWith("/")) file += "index.html";
+        return `${attr}="${up}${file}${hash ? "#" + hash : ""}"`;
+      });
+    });
+  }
+
   return {
     dir: { input: "src", output: "_site", includes: "_includes", data: "_data" },
     markdownTemplateEngine: "njk",
