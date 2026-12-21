@@ -99,3 +99,8 @@
   .post__cta { padding: 28px; }
   .post__compare-row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
 }
+
+.post__body table { width: 100%; border-collapse: collapse; margin: 1.5em 0; overflow-wrap: anywhere; font-size: .94em; }
+.post__body th, .post__body td { text-align: left; vertical-align: top; padding: .7em; border-bottom: 1px solid var(--line); }
+.post__body th { background: var(--green-600); color: var(--paper); }
+.post__body td:first-child { width: 38%; font-weight: 600; }
