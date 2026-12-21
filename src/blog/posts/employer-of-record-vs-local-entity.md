@@ -62,6 +62,8 @@ However, this arrangement must reflect a genuine independent working relationshi
 
 Simply referring to someone as a freelancer or contractor does not necessarily make them one under local employment law. Authorities may consider the [actual working relationship](https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB%3A12100%3A0%3A%3ANO%3A%3AP12100_INSTRUMENT_ID%3A312535), including the degree of supervision, independence and integration into the organisation.
 
+For examples from seven Asian markets, see our guide to [the risks of employee misclassification](/insights/employee-contractor-misclassification/).
+
 Where the intention is to hire an employee who works as an integral part of the business, an Employer of Record may be a more appropriate alternative.
 
 ## What is an Employer of Record (EOR)?

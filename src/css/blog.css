@@ -101,7 +101,7 @@
 }
 
 .post__body table { width: 100%; border-collapse: collapse; margin: 1.5em 0; overflow-wrap: anywhere; font-size: .94em; }
-.post__body th, .post__body td { text-align: left; vertical-align: top; padding: .7em; border-bottom: 1px solid var(--line); }
+.post__body th, .post__body td { text-align: left; vertical-align: top; padding: .7em; border: 1px solid var(--sage); }
 .post__body th { background: var(--green-600); color: var(--paper); }
 .post__body td:first-child { width: 38%; font-weight: 600; }
 
@@ -109,6 +109,9 @@
 @media (max-width: 640px) {
   .post__body .classification-markets thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .post__body .classification-markets :is(table, tbody, tr, td) { display: block; }
-  .post__body .classification-markets td:first-child { width: 100%; padding: 1em 0 .2em; color: var(--green-600); border: 0; }
-  .post__body .classification-markets td + td { padding: 0 0 1em; }
+  .post__body .classification-markets table { border: 1px solid var(--sage); }
+  .post__body .classification-markets tr + tr { border-top: 1px solid var(--sage); }
+  .post__body .classification-markets td { border: 0; }
+  .post__body .classification-markets td:first-child { width: 100%; padding: 1em .7em .2em; color: var(--green-600); border: 0; }
+  .post__body .classification-markets td + td { padding: 0 .7em 1em; }
 }
