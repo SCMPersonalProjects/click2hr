@@ -143,6 +143,8 @@ Certain activities may also create a taxable business presence, known as a [perm
 
 The suitability of an EOR or contractor arrangement should therefore be assessed in the context of both the jurisdiction and the intended business activities.
 
+Even within one country, the applicable employment rules can vary. In Bhutan, for example, [Gelephu Mindfulness City has its own employment legislation](/insights/bhutan-gelephu-mindfulness-city-employment-law/).
+
 ## Finding the right operating model and partners
 
 At Click2HR, we support businesses in navigating the practical complexities of international expansion and establishing their HR operations across different jurisdictions.
