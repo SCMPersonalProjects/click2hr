@@ -115,3 +115,8 @@
   .post__body .classification-markets td:first-child { width: 100%; padding: 1em .7em .2em; color: var(--green-600); border: 0; }
   .post__body .classification-markets td + td { padding: 0 .7em 1em; }
 }
+
+.post__credited { max-width: 760px; margin: 32px auto; }
+.post__credited img { width: 100%; height: auto; border-radius: var(--radius-md); }
+.post__credited figcaption, .post-card small { display: block; margin-top: 8px; font-size: 13px; color: var(--ink-soft); }
+.post-card img[src$="thangka-enlightenment-manuscript.webp"] { object-position: center 92%; }

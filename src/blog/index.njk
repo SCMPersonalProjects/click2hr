@@ -3,7 +3,7 @@ layout: layouts/base.njk
 title: "International HR Insights | Click2HR"
 description: "Practical perspectives on employment, compliance, HR operations and technology for businesses managing teams across borders."
 permalink: /blog/
-styles: ["/css/blog.css"]
+styles: ["/css/blog.css?v=4902813"]
 ---
 <main class="blog">
   <section class="section">
@@ -37,6 +37,7 @@ styles: ["/css/blog.css"]
             <time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time>
             <h2>{{ post.data.title }}</h2>
             <p>{{ post.data.description }}</p>
+            {% if post.data.imageCredit %}<small>{{ post.data.imageCredit }}</small>{% endif %}
           </div>
         </a>
         {%- endfor %}

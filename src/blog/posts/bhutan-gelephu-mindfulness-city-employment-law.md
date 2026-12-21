@@ -6,8 +6,9 @@ permalink: /insights/bhutan-gelephu-mindfulness-city-employment-law/
 description: "Which laws apply when hiring in Bhutan’s Gelephu Mindfulness City? Explore how GMC draws on Singapore and Abu Dhabi and where its own employment laws take over."
 date: 2026-12-21
 category: "International Expansion"
-image: /assets/img/blog/bhutan-punakha-dzong.jpg
-imageAlt: "Punakha Dzong beside the river in Bhutan, with wooded hills behind it. Photograph by Danielle Leenders."
+image: /assets/img/blog/thangka-enlightenment-manuscript.webp
+imageAlt: "Manuscript pages fanned out above an ornate gold cover with red and turquoise details"
+imageCredit: "Image source: Thangka Enlightenment"
 intro: "What do Singapore, Abu Dhabi and the Himalayan Kingdom of Bhutan have in common?"
 cta:
   heading: "Planning your first international hires?"

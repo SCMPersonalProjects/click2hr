@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 ogType: article
-styles: ["/css/blog.css?v=74950f7"]
+styles: ["/css/blog.css?v=4902813"]
 ---
 {#
   Blog post layout. Each post is a Markdown file in src/blog/posts/ with front matter:
@@ -22,7 +22,14 @@ styles: ["/css/blog.css?v=74950f7"]
     <h1 class="post__title">{{ title }}</h1>
     <time class="post__date" datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>
 
+    {% if imageCredit %}
+    <figure class="post__credited">
+      <img src="{{ image }}" alt="{{ imageAlt }}" width="1536" height="1307">
+      <figcaption>{{ imageCredit }}</figcaption>
+    </figure>
+    {% else %}
     <img class="post__image" src="{{ image }}" alt="{{ imageAlt }}" width="1200" height="800">
+    {% endif %}
 
     {%- set sections = content | headings %}
     <div class="post__layout">
