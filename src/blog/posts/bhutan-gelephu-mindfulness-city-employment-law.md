@@ -3,92 +3,80 @@ title: "One country, different laws. What international employers need to know a
 seoTitle: "Hiring in Bhutan: Gelephu Mindfulness City employment law"
 articleOrigin: "https://click2hr.eu"
 permalink: /insights/bhutan-gelephu-mindfulness-city-employment-law/
-description: "Hiring in Bhutan’s Gelephu Mindfulness City? Find out where Singapore law fits in and what to check before agreeing salaries, working hours and start dates."
+description: "Which laws apply when hiring in Bhutan’s Gelephu Mindfulness City? Explore how GMC draws on Singapore and Abu Dhabi and where its own employment laws take over."
 date: 2026-12-21
 category: "International Expansion"
 image: /assets/img/blog/bhutan-punakha-dzong.jpg
 imageAlt: "Punakha Dzong beside the river in Bhutan, with wooded hills behind it. Photograph by Danielle Leenders."
-intro: "What do Singapore, Abu Dhabi and the Himalayan Kingdom of Bhutan have in common? More than you might expect if you are planning to hire in Gelephu Mindfulness City."
+intro: "What do Singapore, Abu Dhabi and the Himalayan Kingdom of Bhutan have in common?"
 cta:
   heading: "Planning your first international hires?"
   text: "Talk to Click2HR about adapting your employment contracts, payroll and HR processes to a new market."
   button: "Get in touch"
 ---
 
-If you were preparing to hire your first employee in Bhutan, you might start by looking up annual leave, working hours and notice periods. You would probably search for “Bhutan employment law”.
+Elements of all three legal systems are coming together in [Gelephu Mindfulness City (GMC)](https://gmchr.com/bhutan-gmc.html), one of Asia’s most ambitious economic development projects.
 
-If the role is based in [Gelephu Mindfulness City (GMC)](https://gmchr.com/bhutan-gmc.html), that search could take you to the wrong legislation.
+Established by [Royal Charter](https://gmc-image-storage.s3.ap-southeast-1.amazonaws.com/legislatioin/ff6qho5sstlxip549gkrvabx.pdf) in February 2024, GMC is a Special Administrative Region in southern Bhutan with its own executive, legislative and judicial powers.
 
-**GMC has its own Employment Act.** Much of it will look familiar to anyone who has worked in HR in Singapore. Read closely, though, and even the dollar sign has a different meaning.
+For international businesses, this means that establishing a company, employing people or conducting business in GMC may involve significantly different legal requirements from those applicable elsewhere in Bhutan.
 
-## Why does Bhutan have different legal frameworks?
+But how do you build a legal system for an entirely new economic region?
 
-In February 2024, Bhutan’s King granted a [Royal Charter](https://gmc-image-storage.s3.ap-southeast-1.amazonaws.com/legislatioin/ff6qho5sstlxip549gkrvabx.pdf) establishing Gelephu Mindfulness City as a Special Administrative Region in southern Bhutan. The Charter gives the region its own legislative, executive and judicial powers.
+## Drawing on Singapore and Abu Dhabi
 
-The ambition is to attract international investment, technology and talent while preserving the cultural and spiritual heritage of [Bhutan](https://gmchr.com/insights/discovering-bhutan/) and its commitment to Gross National Happiness.
+Writing legislation is only part of the challenge. When two businesses disagree over the terms of a contract, for instance, it helps to know how courts have interpreted similar agreements in the past.
 
-For employers, one practical consequence of that autonomy is that a company with a team in Thimphu may need to revisit its employment arrangements when it opens an office in Gelephu. Even a business with years of experience in Bhutan has some homework to do.
+By adopting Singapore’s common law, GMC can draw on a body of legal principles developed through generations of court decisions. It has also adopted selected Singapore statutes covering matters as varied as electronic transactions and the protection of personal data.
 
-## What do Singapore and Abu Dhabi have to do with Bhutan?
-
-How do you establish a legal system for a new economic region? In GMC’s case, part of the answer was to draw on legal principles and legislation already in use elsewhere.
-
-The [Application of Laws Act 2024](https://gmc-image-storage.s3.ap-southeast-1.amazonaws.com/legislatioin/jsgr3bgwj08meocxl3ab0jtt.pdf) explains how the different sources fit together.
+Abu Dhabi’s contribution is more specialised. Through Abu Dhabi Global Market (ADGM), an international financial centre in the United Arab Emirates, GMC draws on an established framework for regulating financial services.
 
 <div class="classification-markets">
 <table>
 <thead><tr><th scope="col">Source</th><th scope="col">What it contributes to GMC</th></tr></thead>
 <tbody>
-<tr><td>Bhutan</td><td>The Royal Charter establishes GMC’s powers. National laws continue to apply in circumstances set out in the Act.</td></tr>
-<tr><td>Singapore</td><td>Common law and selected legislation, including laws on personal data protection and electronic transactions, adapted to GMC.</td></tr>
-<tr><td>Abu Dhabi Global Market (ADGM)</td><td>Selected financial services rules covering areas such as banking, insurance and investment funds.</td></tr>
-<tr><td>GMC</td><td>Its own legislation, including laws on companies, employment, foreign workers and income tax.</td></tr>
+<tr><td>Bhutan</td><td>The Royal Charter establishes GMC’s powers. National laws continue to apply in certain circumstances.</td></tr>
+<tr><td>Singapore</td><td>Common law and selected civil and commercial legislation.</td></tr>
+<tr><td>Abu Dhabi Global Market (ADGM)</td><td>Selected rules for banking, insurance and investment funds.</td></tr>
+<tr><td>GMC</td><td>Local legislation on companies, employment, foreign workers and income tax, among other areas.</td></tr>
 </tbody>
 </table>
 </div>
 
-Singapore’s influence extends beyond written legislation. Its common law, which includes principles developed through court decisions, also forms part of GMC law, subject to local circumstances and modifications. Those principles could matter in a dispute over a contractual bonus, for example.
+## How do these different laws work together?
 
-Abu Dhabi’s contribution is more specialised. A financial institution hiring in GMC may need to consider regulatory requirements for particular roles alongside its obligations as an employer.
+In very simplified terms, GMC’s [Application of Laws Act 2024](https://gmc-image-storage.s3.ap-southeast-1.amazonaws.com/legislatioin/jsgr3bgwj08meocxl3ab0jtt.pdf) brings these sources together in three layers. They can apply alongside one another.
+
+### 1. GMC-specific legislation and local adaptations
+
+Start with the rules GMC has put in place for the issue at hand. Where GMC has changed a provision it adopted from elsewhere, the local version applies. The GMC Authority can also issue guidance to clarify how the rules work in practice.
+
+### 2. Singapore common law and adopted legislation
+
+Singapore common law already forms part of GMC law, alongside the legislation GMC has adopted. Both can evolve over time. Changes in Singapore can carry through to GMC, subject to local circumstances and any modifications or exceptions GMC makes.
+
+### 3. Where Bhutanese law continues to apply
+
+For matters outside the adopted frameworks, the GMC Authority determines which laws apply. Bhutanese law continues to have a role, with an important distinction. In civil and commercial matters, the starting assumption is that Singapore law applies. In other areas, including criminal matters, Singapore law can guide interpretation without carrying that same presumption.
 
 ## Does Singapore employment law apply in GMC?
 
-There is a good reason why you might have read that it does. Singapore’s Employment Act 1968 appeared in the original list of laws adopted by GMC.
+The answer has changed since GMC was established.
 
-Section 1 of [GMC’s Employment Act 2025](https://gmc-image-storage.s3.ap-southeast-1.amazonaws.com/legislatioin/x46qvutvhw2dqbxegu9gspcs.pdf) expressly repeals that earlier provision and gives the local Act effect from 26 December 2024. A future change to Singapore’s statutory leave entitlements, for example, would therefore require a separate check in GMC.
+Singapore’s Employment Act 1968 was among the first laws GMC adopted. GMC has since replaced it with its own [Employment Act 2025](https://gmc-image-storage.s3.ap-southeast-1.amazonaws.com/legislatioin/x46qvutvhw2dqbxegu9gspcs.pdf), which took effect from 26 December 2024. It has also enacted its own [Employment of Foreign Workforce Act](https://gmc-image-storage.s3.ap-southeast-1.amazonaws.com/legislatioin/io9o272vwyo4gaelo4mykoxq.pdf).
 
-Consider what this means for payroll.
+Much of the wording will feel familiar to HR teams in Singapore. But a change to statutory leave in Singapore, for example, no longer automatically changes what employees in GMC are entitled to.
 
-Section 35 sets a monthly salary threshold of **US$500** for coverage under Part 4, which deals with matters including rest days and working hours. Section 2AA explains why the dollar sign in the Act means US dollars. Section 35 also specifies which payments to exclude and allows a designated officer to prescribe a different threshold.
+For a business [considering how to establish a local presence](/insights/employer-of-record-vs-local-entity/), that has a practical consequence. Whether your starting point is a Bhutan country guide or your existing Singapore handbook, check the [current GMC legislation](https://gmc.bt/legislation) before making commitments to your first employees.
 
-Imagine two employees who each receive US$550 a month. One earns US$550 in basic salary. The other earns US$480 plus a US$70 transport allowance.
+## Developing a legal identity of its own
 
-Under the threshold printed in the Act, the first employee falls above it. The second falls below it because allowances are excluded. A payroll system using total monthly pay would miss that distinction.
+The Royal Charter sets out an ambition to attract international investment and talent while preserving [Bhutan’s cultural heritage](https://gmchr.com/insights/discovering-bhutan/) and commitment to Gross National Happiness.
 
-## What happens when GMC legislation is silent?
+For those of us working in international HR, this raises a particularly interesting question.
 
-Suppose an employee leaves to join a competitor. The employer wants to know whether it can enforce a restriction in the employment contract. Searching the Employment Act alone may take you only so far.
+**How will a city inspired by Gross National Happiness translate that ambition into the everyday experience of employment?**
 
-The next step is to identify the precise legal question. For a contractual restriction, Singapore common law as it applies in GMC may already provide relevant principles.
+The answer will depend as much on the organisations establishing themselves there as on the legislation being developed.
 
-For matters that remain unresolved under sections 3 to 5 of the Application of Laws Act, section 7 gives the GMC Authority responsibility for determining which laws apply. Bhutanese law continues to play a role. Singapore law carries a presumption in civil and commercial matters and can guide interpretation in other areas.
-
-That distinction matters when someone suggests filling a gap in an HR policy by copying the corresponding rule from Singapore.
-
-## What should international employers check before making an offer?
-
-**Where will the employee actually work?** Establish who will employ them, where they will be based and whether they will regularly work outside GMC. Consider these questions when [choosing between an Employer of Record and a local entity](/insights/employer-of-record-vs-local-entity/).
-
-**What exactly have you agreed to pay?** Separate basic salary, allowances and variable payments in the offer. Ask your payroll provider to walk you through how these affect working time and overtime calculations.
-
-**Can the employee start on the proposed date?** For an international transfer, check the [Employment of Foreign Workforce Act 2025](https://gmc-image-storage.s3.ap-southeast-1.amazonaws.com/legislatioin/io9o272vwyo4gaelo4mykoxq.pdf). Section 5 generally requires a valid work pass. Confirm the applicable requirements and any exemptions before committing to a relocation date.
-
-## How will employment in GMC evolve?
-
-The shift from Singapore’s Employment Act to GMC’s own legislation illustrates how quickly a country guide can become outdated. Employers can follow developments through the [GMC Authority’s legislation portal](https://gmc.bt/legislation).
-
-There is also a question that no legislative update will answer for an employer. If two colleagues work the same shifts but only one falls within the statutory working hours provisions, how should the company organise rest days for both?
-
-In a city inspired by Gross National Happiness, one of the first opportunities to put that ambition into practice may be the first shift roster.
-
-*Published 21 December 2026. This article provides general information. Confirm current rules and any applicable orders or exemptions for your circumstances before acting.*
+*Updated 22 December 2026. This article provides general information and does not constitute legal advice.*
