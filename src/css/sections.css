@@ -148,16 +148,17 @@
 .contact__text { max-width: 500px; }
 .contact h2 { margin-bottom: 32px; }
 .contact p.body { font-size: 18px; color: var(--contact-text); }
-.contact__links { display: flex; gap: 12px; margin-top: 48px; }
+.contact__links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 48px; }
 .contact__links a {
-  display: grid; place-items: center;
-  width: 48px; height: 48px; border-radius: 50%;
+  display: flex; align-items: center; gap: 12px;
+  min-height: 48px; max-width: 100%; padding: 12px 20px; border-radius: var(--radius-pill); text-decoration: none;
   background: var(--sage); color: var(--white);
   box-shadow: var(--shadow-button);
   transition: transform 0.15s ease;
 }
 .contact__links a:hover { transform: translateY(-2px); }
-.contact__links svg { width: 22px; height: 22px; }
+.contact__links svg { width: 22px; height: 22px; flex: none; }
+.contact__links span { overflow-wrap: anywhere; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--green-900); color: var(--mint); padding: 40px 0 28px; font-size: 14px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
