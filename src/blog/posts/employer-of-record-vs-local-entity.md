@@ -149,7 +149,7 @@ Even within one country, the applicable employment rules can vary. In Bhutan, fo
 
 At Click2HR, we support businesses in navigating the practical complexities of international expansion and establishing their HR operations across different jurisdictions.
 
-We help businesses evaluate their employment models and, where appropriate, introduce them to suitable Employer of Record providers, corporate service providers, payroll specialists and other professional partners based on their target market and specific requirements.
+We help businesses evaluate their employment models and, where appropriate, introduce them to suitable Employer of Record providers, corporate service providers, payroll specialists and other professional partners based on their target market and specific requirements. If you are ready to establish a company, our [guide to selecting corporate, HR and payroll service providers](/insights/corporate-service-providers-international-expansion/) explains the different roles and how they fit together.
 
 Whether you are hiring your first employee overseas or building an established local operation, we can support the development and ongoing management of your HR function, regardless of the employment model you choose.
 

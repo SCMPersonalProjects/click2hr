@@ -68,7 +68,7 @@ Singapore’s Employment Act 1968 was among the first laws GMC adopted. GMC has 
 
 Much of the wording will feel familiar to HR teams in Singapore. But a change to statutory leave in Singapore, for example, no longer automatically changes what employees in GMC are entitled to.
 
-For a business [considering how to establish a local presence](/insights/employer-of-record-vs-local-entity/), that has a practical consequence. Whether your starting point is a Bhutan country guide or your existing Singapore handbook, check the [current GMC legislation](https://gmc.bt/legislation) before making commitments to your first employees.
+For a business [considering how to establish a local presence](/insights/employer-of-record-vs-local-entity/), that has a practical consequence. Whether your starting point is a Bhutan country guide or your existing Singapore handbook, check the [current GMC legislation](https://gmc.bt/legislation) before making commitments to your first employees. Our [guide to choosing professional service providers when setting up overseas](/insights/corporate-service-providers-international-expansion/) explores the different kinds of operational support, including GMC’s specific incorporation requirements.
 
 ## Developing a legal identity of its own
 
