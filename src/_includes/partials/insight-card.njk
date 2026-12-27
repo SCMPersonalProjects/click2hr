@@ -1,0 +1,19 @@
+{% set topicId = insights.byUrl[post.url] %}
+{# New articles with a recognised category appear in that filter automatically. #}
+{% if not topicId %}
+  {% for topic in insights.topics %}
+    {% if topic.label == post.data.category %}{% set topicId = topic.id %}{% endif %}
+  {% endfor %}
+{% endif %}
+<a class="post-card" data-topic="{{ topicId or '' }}" href="{{ post.url }}">
+  <img src="{{ post.data.image }}" alt="" width="600" height="400" loading="lazy">
+  <div class="post-card__body">
+    <time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time>
+    {% for topic in insights.topics %}
+      {% if topic.id == topicId %}<p class="insight-topic">{{ topic.label }}</p>{% endif %}
+    {% endfor %}
+    {% if cardHeading == "h3" %}<h3>{{ post.data.title }}</h3>{% else %}<h2>{{ post.data.title }}</h2>{% endif %}
+    <p>{{ post.data.description }}</p>
+    {% if post.data.imageCredit %}<small>{{ post.data.imageCredit }}</small>{% endif %}
+  </div>
+</a>

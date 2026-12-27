@@ -3,7 +3,7 @@ layout: layouts/base.njk
 title: "International HR Insights | Click2HR"
 description: "Practical perspectives on employment, compliance, HR operations and technology for businesses managing teams across borders."
 permalink: /blog/
-styles: ["/css/blog.css?v=4902813"]
+styles: ["/css/blog.css?v=4902813", "/css/insights-discovery.css?v=20261227"]
 ---
 <main class="blog">
   <section class="section">
@@ -12,16 +12,23 @@ styles: ["/css/blog.css?v=4902813"]
       <h1 class="blog__title">International HR Insights</h1>
       <p class="blog__intro">Practical perspectives on employment, compliance, HR operations and technology for businesses managing teams across borders.</p>
 
-      <div class="blog__grid">
+      <div class="insight-filters" role="group" aria-label="Filter insights by topic" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All articles</button>
+        {% for topic in insights.topics %}
+        <button type="button" data-filter="{{ topic.id }}" aria-pressed="false">{{ topic.label }}</button>
+        {% endfor %}
+      </div>
+      <p class="visually-hidden" id="insight-results" role="status"></p>
+      <div class="blog__grid" id="insight-grid">
         {%- set bhutanCard %}
-        <a class="post-card" href="https://gmchr.com/insights/singapore-bhutan-double-taxation-agreement/">
+        <a class="post-card" data-topic="international-expansion" href="https://gmchr.com/insights/singapore-bhutan-double-taxation-agreement/">
           <img src="https://gmchr.com/assets/article-001-prayer-flags.jpg" alt="" width="600" height="400" loading="lazy">
           <div class="post-card__body">
             <time datetime="2026-12-21">21 December 2026</time>
-            <p class="eyebrow">International Mobility</p>
+            <p class="insight-topic">International Expansion</p>
             <h2>Singapore–Bhutan tax agreement: What international employers need to know</h2>
             <p>When employees work across borders, where should they pay tax? The new agreement between Singapore and Bhutan highlights why international assignments require more than simply counting days abroad.</p>
-            <p style="margin-top: 1em"><strong>Read on Mindful HR Bhutan ↗</strong><br>by Click2HR</p>
+            <p class="insight-external"><strong>Read on Mindful HR Bhutan ↗</strong><br>by Click2HR</p>
           </div>
         </a>
         {%- endset %}
@@ -31,18 +38,13 @@ styles: ["/css/blog.css?v=4902813"]
             {{ bhutanCard | safe }}
             {%- set showBhutan = false %}
           {%- endif %}
-        <a class="post-card" href="{{ post.url }}">
-          <img src="{{ post.data.image }}" alt="" width="600" height="400" loading="lazy">
-          <div class="post-card__body">
-            <time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time>
-            <h2>{{ post.data.title }}</h2>
-            <p>{{ post.data.description }}</p>
-            {% if post.data.imageCredit %}<small>{{ post.data.imageCredit }}</small>{% endif %}
-          </div>
-        </a>
+        {% set cardHeading = "h2" %}
+        {% include "partials/insight-card.njk" %}
         {%- endfor %}
         {%- if showBhutan %}{{ bhutanCard | safe }}{% endif %}
       </div>
     </div>
   </section>
 </main>
+<script src="/js/insights.js?v=20261227" defer></script>
+

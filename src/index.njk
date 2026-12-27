@@ -1,8 +1,9 @@
 ---
 layout: layouts/base.njk
 title: "HR Outsourcing & Payroll Services Singapore | Click2HR"
-description: "Your HR team in Southeast Asia without the full-time hire. Senior expertise, dependable delivery and local compliance for companies with teams across Southeast Asia."
+description: "Regional HR operations, payroll management and employment compliance for international businesses in Southeast Asia. An integrated HR function working alongside your existing team."
 permalink: /
+styles: ["/css/blog.css?v=4902813", "/css/insights-discovery.css?v=20261227"]
 ---
 <main id="top">
 
@@ -37,9 +38,9 @@ permalink: /
       <div class="services__head" data-reveal>
         <div>
           <p class="eyebrow">Our services</p>
-          <h2>Establish. Operate. Develop.</h2>
+          <h2>HR Department as a Service</h2>
         </div>
-        <p class="services__intro">From establishing local employment foundations to managing and improving regional HR operations, we provide the people, processes and systems that support international businesses across Southeast Asia.</p>
+        <p class="services__intro">We establish and manage regional HR functions for international businesses across Southeast Asia, working independently or as an extension of your existing HR team.</p>
       </div>
 
       <div class="services__grid" data-reveal>
@@ -55,14 +56,15 @@ permalink: /
           </ul>
         </article>
 
-        <article class="service-card">
+        <article class="service-card service-card--core">
           <h3>Operate</h3>
-          <p class="service-card__label">Managed HR operations</p>
-          <p class="service-card__summary">Dependable, compliant HR delivery throughout the employee lifecycle.</p>
+          <p class="service-card__label">Ongoing HR operations &amp; payroll</p>
+          <p class="service-card__summary">Taking ownership of day-to-day HR operations and employment compliance throughout the employee lifecycle.</p>
           <ul>
             <li>Employee onboarding and offboarding</li>
-            <li>Payroll coordination and benefits administration</li>
+            <li>Payroll management, benefits administration and provider coordination</li>
             <li>Employee support and HR documentation</li>
+            <li>Employee relations and manager support</li>
             <li>Multi-country coordination and HR reporting</li>
           </ul>
         </article>
@@ -74,7 +76,6 @@ permalink: /
           <ul>
             <li>Performance and talent management frameworks</li>
             <li>Career architecture and organisational design</li>
-            <li>Employee relations and manager enablement</li>
             <li>Organisational change and integration</li>
           </ul>
         </article>
@@ -84,6 +85,18 @@ permalink: /
         <h3>HR Engineering</h3>
         <p class="service-card__summary">We are developing our HR engineering practice at the intersection of HR operations, technology and process design. Our focus is on building more reliable, efficient and scalable HR infrastructure through better systems, standardised processes and intelligent automation.</p>
       </article>
+    </div>
+  </section>
+
+  <section class="section audience" aria-labelledby="audience-title">
+    <div class="container">
+      <h2 id="audience-title">Who we support</h2>
+      <ul class="audience__list">
+        <li>International businesses entering Southeast Asian markets.</li>
+        <li>Growing regional teams without dedicated local HR infrastructure.</li>
+        <li>Global HR departments requiring regional expertise and operational capacity.</li>
+        <li>Businesses looking to consolidate fragmented HR and payroll arrangements.</li>
+      </ul>
     </div>
   </section>
 
@@ -182,6 +195,38 @@ permalink: /
     </div>
   </section>
 
+  <section class="section initiative" aria-labelledby="initiative-title">
+    <div class="container">
+      <div class="initiative__panel">
+        <div>
+          <p class="eyebrow">Our specialist initiatives</p>
+          <h2 id="initiative-title">Mindful HR Bhutan by Click2HR</h2>
+          <p>Our dedicated initiative supporting businesses exploring employment opportunities in Bhutan and Gelephu Mindfulness City, combining international HR expertise with responsible employment practices.</p>
+          <a class="initiative__link" href="https://gmchr.com/">Explore Mindful HR Bhutan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section featured-insights" aria-labelledby="featured-insights-title">
+    <div class="container">
+      <div class="featured-insights__head">
+        <h2 id="featured-insights-title">Featured Insights</h2>
+        <a href="/blog/">Explore all Insights</a>
+      </div>
+      <div class="blog__grid">
+        {% for featuredUrl in insights.featured %}
+          {% for post in collections.posts %}
+            {% if post.url == featuredUrl %}
+              {% set cardHeading = "h3" %}
+              {% include "partials/insight-card.njk" %}
+            {% endif %}
+          {% endfor %}
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
   <!-- ===== Contact ===== -->
   <section class="section on-dark contact" id="contact">
     <div class="container">
@@ -207,3 +252,4 @@ permalink: /
     </div>
   </section>
 </main>
+
