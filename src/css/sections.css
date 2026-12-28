@@ -49,7 +49,7 @@
 .hero h1 { font-size: clamp(44px, 6.5vw, 94px); line-height: 1.2; letter-spacing: -0.01em; margin: 36px 0 32px; color: var(--mint); }
 .hero h1 .lines { display: block; max-width: 9em; }
 .hero h1 .accent { display: block; color: var(--teal); font-size: 0.883em; /* 83px against 94px */ }
-.hero__lead { font-size: clamp(18px, 2vw, 28px); font-weight: 300; line-height: 1.5; max-width: 700px; color: var(--hero-text); margin-bottom: 44px; }
+.hero__lead { font-size: clamp(18px, 2vw, 28px); font-weight: 400; line-height: 1.5; max-width: 700px; color: var(--white); margin-bottom: 44px; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero__stats {
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;
@@ -58,7 +58,7 @@
   border-top: 1px solid rgba(255, 255, 255, 0.22);
 }
 .hero__stats dt { font-weight: 700; font-size: 18px; color: var(--cream); }
-.hero__stats dd { margin: 0; font-size: 14px; color: var(--stat-label); }
+.hero__stats dd { margin: 0; font-size: 14px; color: var(--cream); }
 
 /* ---------- Services ---------- */
 .services__head {
@@ -86,7 +86,7 @@
   margin-top: 56px;
   border-radius: var(--radius-lg);
   border: 1px solid rgba(255, 255, 255, 0.25);
-  background: linear-gradient(110deg, rgba(220, 235, 230, 0.55), rgba(190, 225, 210, 0.6));
+  background: var(--green-900);
   overflow: hidden;
 }
 .how__item { padding: 32px 28px 40px; }
@@ -99,7 +99,7 @@
 .testimonials { padding-top: clamp(40px, 8vw, 112px); }
 .testimonials .container { max-width: calc(var(--container) - 28px + 2 * var(--gutter)); }
 .testimonials__head { text-align: center; margin-bottom: 48px; }
-.testimonials__head p:last-child { margin-top: 16px; font-size: 14px; color: var(--sage-light); }
+.testimonials__head p:last-child { margin-top: 16px; font-size: 14px; color: var(--white); }
 .testimonials__track {
   display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 40px) / 3); gap: 20px;
   overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
@@ -131,10 +131,12 @@
   background: var(--white); border-radius: 14px; padding: 16px 20px;
   box-shadow: var(--shadow-soft); min-width: 240px;
 }
-.about__badge strong { display: block; font-size: 16px; }
-.about__badge span { font-size: 13px; color: var(--ink-soft); }
+.about__badge strong { display: block; font-size: 16px; margin-bottom: 3px; }
+.about__badge span { display: block; font-size: 13px; line-height: 1.5; color: var(--ink-body); }
+.about__badge span + span { margin-top: 4px; }
 .about__text h2 { margin-bottom: 32px; }
 .about__text p.body { font-size: 18px; color: var(--ink-about); }
+.on-dark .about__text p.body { color: var(--white); }
 .about__text p.body + p.body { margin-top: 24px; }
 .btn--linkedin {
   flex-direction: column; align-items: flex-start; gap: 2px;
@@ -147,12 +149,13 @@
 /* ---------- Contact ---------- */
 .contact__text { max-width: 500px; }
 .contact h2 { margin-bottom: 32px; }
-.contact p.body { font-size: 18px; color: var(--contact-text); }
+.contact p.body { font-size: 18px; color: var(--white); }
+.on-dark.post__cta p { color: var(--white); }
 .contact__links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 48px; }
 .contact__links a {
   display: flex; align-items: center; gap: 12px;
   min-height: 48px; max-width: 100%; padding: 12px 20px; border-radius: var(--radius-pill); text-decoration: none;
-  background: var(--sage); color: var(--white);
+  background: var(--sage); color: var(--green-900);
   box-shadow: var(--shadow-button);
   transition: transform 0.15s ease;
 }
@@ -166,7 +169,7 @@
 .footer__logo { font-family: var(--font-display); font-weight: 700; font-size: 22px; letter-spacing: -0.03em; margin-bottom: 16px; }
 .footer__about p + p { margin-top: 20px; max-width: 380px; }
 .footer__grid h2 { font-family: var(--font-body); font-size: 15px; font-weight: 400; letter-spacing: 0; margin-bottom: 18px; color: var(--cream); }
-.footer__nav a { display: block; padding: 12px 4px; text-decoration: none; color: var(--footer-link); font-size: 14px; }
+.footer__nav a { display: block; padding: 12px 4px; text-decoration: none; color: var(--cream); font-size: 14px; }
 .footer__nav a:first-child { padding-top: 0; }
 .footer__nav a:hover { color: var(--white); }
 .footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 24px; font-size: 12px; }
