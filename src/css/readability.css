@@ -1,0 +1,12 @@
+/* Shared accessibility and founder-caption refinements. */
+.on-dark .eyebrow { color: var(--cream); }
+.hero__lead { font-weight: 400; color: var(--white); }
+.hero__stats dd { color: var(--cream); }
+.how__panel { background: var(--green-900); }
+.testimonials__head p:last-child { color: var(--white); }
+.about__badge strong { margin-bottom: 3px; }
+.about__badge span { display: block; font-size: 13px; line-height: 1.5; color: var(--ink-body); }
+.about__badge span + span { margin-top: 4px; }
+.on-dark .about__text p.body, .contact p.body, .on-dark.post__cta p { color: var(--white); }
+.contact__links a { color: var(--green-900); }
+.footer__nav a { color: var(--cream); }
