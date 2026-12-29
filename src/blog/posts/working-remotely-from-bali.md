@@ -2,7 +2,7 @@
 title: "“We work remotely. Why does it matter if my employee works from Bali?”"
 seoTitle: "Working remotely from abroad. What employers should know"
 articleOrigin: "https://click2hr.eu"
-permalink: /insights/working-remotely-from-bali/
+permalink: /insights/working-from-anywhere/
 description: "Before approving remote work abroad, check what your employee will do, how the days add up for your business and what you’ve promised clients about data access."
 date: 2026-12-29
 category: "Employment & Compliance"

@@ -7,7 +7,7 @@ export default {
     { id: "culture-people", label: "Culture & People" },
   ],
   byUrl: {
-    "/insights/working-remotely-from-bali/": "employment-compliance",
+    "/insights/working-from-anywhere/": "employment-compliance",
     "/insights/corporate-service-providers-international-expansion/": "international-expansion",
     "/insights/employer-of-record-vs-local-entity/": "international-expansion",
     "/insights/bhutan-gelephu-mindfulness-city-employment-law/": "international-expansion",
