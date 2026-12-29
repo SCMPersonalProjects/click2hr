@@ -6,8 +6,8 @@ permalink: /insights/working-remotely-from-bali/
 description: "Before approving remote work abroad, check what your employee will do, how the days add up for your business and what you’ve promised clients about data access."
 date: 2026-12-29
 category: "Employment & Compliance"
-image: /assets/img/blog/working-remotely-from-bali.webp
-imageAlt: "Laptop and coffee on a shaded terrace overlooking rice fields and palm trees in Bali"
+image: /assets/img/blog/remote-work-terrace.webp
+imageAlt: "An open laptop on a shaded resort terrace overlooking palm trees and the sea"
 intro: "Or Phuket, Barcelona or their parents’ spare bedroom in another country. Feel free to insert your favourite destination."
 cta:
   heading: "Reviewing your remote working policy?"
